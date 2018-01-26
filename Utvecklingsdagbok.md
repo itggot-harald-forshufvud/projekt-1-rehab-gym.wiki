@@ -5,6 +5,7 @@
 * Skapat en html-fil och css-fil
 * Gjort klart min layout
 * Skapat en tillfällig logga
+* Lade till ett typsnitt
 
 
 ## Vad har du lärt dig/vad var svårt att förstå?
