@@ -1,3 +1,21 @@
+# 2018-02-02
+## Vad har jag gjort idag?
+
+* Jag har skapat mina olika element
+* Jag fixade så att min hemsida ändrar sig som jag vill, beroende på vilket format skärmen har
+* Jag har försökt att samarbeta med css och göra en snygg sida
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Jag har lärt lite om hur man använder Javascript
+* Det är svårt att förstå exakt vad som händer när jag ändrar saker i min css-fil och hur jag ska få de som jag vill
+* Jag har också lärt mig hur man använder sig av bilder för att definiera resten av sidan.
+* Jag har blivit påmind (igen) att det är viktigt att kolla stavfel då det påverkar hela sidan 
+
+## Vad ska du göra nästa gång?
+
+Nästa gång ska jag vinna över css och se till att orda min sida så att man kan avläsa den.
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
@@ -15,6 +33,13 @@ Jag lärde mig hur man använde sig av en bild för att scale:a på sin sida. De
 ## Vad ska du göra nästa gång?
 
 Nästa gång ska jag fortsätta med min sida, fixa min css dvs gör så att sidan ser ut. Jag ska också se till att min sida ändrar storlek utifrån min bild
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+## Vad ska du göra nästa gång?
 
 
 
@@ -32,3 +57,14 @@ Jag lärde mig hur github fungerar och blev mer bekväm med photoshop
 ## Vad ska du göra nästa gång?
 
 Jag ska göra klart min layout, skapa min sida och börja på min header. Jag ska också skapa en css-fil
+
+
+***
+
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+## Vad ska du göra nästa gång?
