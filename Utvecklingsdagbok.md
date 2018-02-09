@@ -1,3 +1,22 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+* Jag har fixat en malfunction som gjorde att jag fick en grå zon när jag ändrade storleken på min sida
+* Jag har fixat mina färger och ordat upp sidan så att den nästan ser okej ut
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Det är svårt att identifiera problemen som uppstår. För vissa delar av css påverkar varadnra på sätt jag inte ser från början
+* Jag repeterade och blev bekväm med hur man använde paddings, och margins för att få sidan att se bättre ut
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag fixa den sista css:en så att sidan ser helt rätt ut
+* Jag ska påbörja Javascript för att göra en meny
+
+***
+
 # 2018-02-02
 ## Vad har jag gjort idag?
 
@@ -16,6 +35,8 @@
 
 Nästa gång ska jag vinna över css och se till att orda min sida så att man kan avläsa den.
 
+***
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
@@ -33,6 +54,9 @@ Jag lärde mig hur man använde sig av en bild för att scale:a på sin sida. De
 ## Vad ska du göra nästa gång?
 
 Nästa gång ska jag fortsätta med min sida, fixa min css dvs gör så att sidan ser ut. Jag ska också se till att min sida ändrar storlek utifrån min bild
+
+***
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
