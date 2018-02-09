@@ -7,7 +7,7 @@
 
 ## Vad har du lärt dig/vad var svårt att förstå?
 
-* Jag har lärt lite om hur man använder Javascript
+* Jag har lärt mig lite om hur man använder Javascript
 * Det är svårt att förstå exakt vad som händer när jag ändrar saker i min css-fil och hur jag ska få de som jag vill
 * Jag har också lärt mig hur man använder sig av bilder för att definiera resten av sidan.
 * Jag har blivit påmind (igen) att det är viktigt att kolla stavfel då det påverkar hela sidan 
