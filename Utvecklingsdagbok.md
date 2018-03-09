@@ -1,3 +1,27 @@
+***
+
+# 2018-03-09
+
+## Vad har jag gjort idag?
+
+* Jag har fixat med stasis och en layoutsida som resten av undersidorna rättar sig efter.
+* Jag har gjort samma sak med sass och css och scss.
+* Jag har lagt till mina undersidor, byt logo till rätt och fixat lite med förhållanden mellan olika element.
+* Jag har lagt till en navigationsbar
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Jag har lärt mig hur man använder stasis och hur man använder erb.
+* Jag har också lärt mig hur man gör samma sak med css (sass)
+* Det var svårt att göra alla olika moment, och att felsöka om det inte fungerar när man gör om en sida till stasis-based
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag ändra min nav och skriva mitt Javascript
+' Jag ska också fylla och ändra de andra undersidorna
+ 
+
+***
 # 2018-02-09
 
 ## Vad har jag gjort idag?
@@ -33,7 +57,7 @@
 
 ## Vad ska du göra nästa gång?
 
-Nästa gång ska jag vinna över css och se till att orda min sida så att man kan avläsa den.
+* Nästa gång ska jag vinna över css och se till att orda min sida så att man kan avläsa den.
 
 ***
 
@@ -49,23 +73,15 @@ Nästa gång ska jag vinna över css och se till att orda min sida så att man k
 
 ## Vad har du lärt dig/vad var svårt att förstå?
 
-Jag lärde mig hur man använde sig av en bild för att scale:a på sin sida. Det var svårt att förstå alla olika filsorter, och var man ska spara vad(bilder från photoshop). Det var också jobbigt men inte svårt att fixa den snyggaste, strukturen för min sida. Och som de flesta kan läsa.
+* Jag lärde mig hur man använde sig av en bild för att scale:a på sin sida.
+* Det var svårt att förstå alla olika filsorter, och var man ska spara vad(bilder från photoshop).
+* Det var också jobbigt men inte svårt att fixa den snyggaste, strukturen för min sida. Och som de flesta kan läsa.
 
 ## Vad ska du göra nästa gång?
 
-Nästa gång ska jag fortsätta med min sida, fixa min css dvs gör så att sidan ser ut. Jag ska också se till att min sida ändrar storlek utifrån min bild
+* Nästa gång ska jag fortsätta med min sida, fixa min css dvs gör så att sidan ser ut. Jag ska också se till att min sida ändrar storlek utifrån min bild
 
 ***
-
-# 2018-02-02
-
-## Vad har jag gjort idag?
-
-## Vad har du lärt dig/vad var svårt att förstå?
-
-## Vad ska du göra nästa gång?
-
-
 
 # 2018-01-19
 
@@ -76,11 +92,11 @@ Nästa gång ska jag fortsätta med min sida, fixa min css dvs gör så att sida
 
 ## Vad har du lärt dig/vad var svårt att förstå?
 
-Jag lärde mig hur github fungerar och blev mer bekväm med photoshop
+* Jag lärde mig hur github fungerar och blev mer bekväm med photoshop
 
 ## Vad ska du göra nästa gång?
 
-Jag ska göra klart min layout, skapa min sida och börja på min header. Jag ska också skapa en css-fil
+* Jag ska göra klart min layout, skapa min sida och börja på min header. Jag ska också skapa en css-fil
 
 
 ***
