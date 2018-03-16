@@ -1,5 +1,41 @@
 ***
 
+# 2018-16-03
+
+## Vad har jag gjort idag?
+
+* Lärt mig om hur man använder Photoshop icke-destruktivt samt hjälpt andra med scss, stais och sass
+* Gjort en interactives css-fil för knappar och rutor (att skriva i)
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Jag har lärt mig om hur photoshop fungerar på en bättre nivå
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag göra min rutor för skapa konto/logga in
+
+***
+
+# 2018-03-13
+
+## Vad har jag gjort idag?
+
+* Lade till Javascript 
+* Ändrade lite i mitt grid
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Det var svårt att skriva Javascript och identifiera olika problem som uppstod i min grid
+* Lärt mig olika nya namn för "samma" saker tex position: fixed/absolute. 
+* Lärt mig hur Javascript fungerar och lite hur man skriver det
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag lägga till en logga in/skapa konto del på sidan
+
+***
+
 # 2018-03-09
 
 ## Vad har jag gjort idag?
