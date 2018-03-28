@@ -11,7 +11,7 @@
 * !important är min bästa vän
 ## Vad ska du göra nästa gång?
 
-*Göra klart min photoshop fil och ändra min nav för desktop
+* Göra klart min photoshop fil och ändra min nav för desktop
 
 ***
 
