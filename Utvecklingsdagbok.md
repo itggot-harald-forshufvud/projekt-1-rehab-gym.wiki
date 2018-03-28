@@ -1,3 +1,20 @@
+# 2018-03-28
+
+## Vad har jag gjort idag?
+
+* Gjort klart min sida
+* Gjort klart min photoshopbild
+* Ändrat det sista i min media query för desktop
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Det var som vanligt svårt att förstå när och vad det var med css:en som blev fel
+* Jag har förstått mer hur photoshop fingerar och lärt mig att använda clone stamp tool
+
+## Vad ska du göra nästa gång?
+
+* Inget
+
 ***
 # 2018-03-27
 
@@ -9,6 +26,7 @@
 
 * Lärt mig om hur photoshop funkar och hur man arbetar icke-destruktivt
 * !important är min bästa vän
+
 ## Vad ska du göra nästa gång?
 
 * Göra klart min photoshop fil och ändra min nav för desktop
