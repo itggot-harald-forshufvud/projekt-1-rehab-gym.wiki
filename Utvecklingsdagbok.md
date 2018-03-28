@@ -1,4 +1,19 @@
 ***
+# 2018-03-27
+
+## Vad har jag gjort idag?
+
+* Lagt till psd filer och ändrat mitt desktopläge
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Lärt mig om hur photoshop funkar och hur man arbetar icke-destruktivt
+* !important är min bästa vän
+## Vad ska du göra nästa gång?
+
+*Göra klart min photoshop fil och ändra min nav för desktop
+
+***
 
 # 2018-16-03
 
